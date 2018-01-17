@@ -1,0 +1,1 @@
+lpass ls "top\\subfolder"
