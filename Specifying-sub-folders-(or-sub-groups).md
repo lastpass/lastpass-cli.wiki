@@ -1,9 +1,9 @@
-**Be careful about the forward slash and backslash**
+**Be careful about the forward slash and backslash and shell quoting**
 
 If you have organized your sites into a folder tree, you can specify a specific folder using the following syntax:
 
 ```
-lpass ls top\subfolder
+lpass ls top\\subfolder
 ```
 
 or
@@ -21,7 +21,7 @@ does not work.
 However, to specify a site:
 
 ```
-lpass show top\subfolder/my-site
+lpass show top\\subfolder/my-site
 ```
 or
 ```
